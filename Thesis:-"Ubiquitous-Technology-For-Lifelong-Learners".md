@@ -1,5 +1,3 @@
-# Thesis: "Ubiquitous Technology For Lifelong Learners"
-
 This repository comprises the list of LaTeX, PDFs, images, bbl ... and structure used to generate the final book of my thesis.
 
 This piece of LaTeX work implies a suitable base that might be reused as a template by further doctoral candidates the at the Open University of The Netherlands.
